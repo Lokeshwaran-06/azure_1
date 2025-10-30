@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lokeshwaran C — Interactive Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+    :root{
+      --accent:#2563eb;
+      --bg1:#eef2ff;
+      --bg2:#ffffff;
+      --text:#1e293b;
+      --muted:#64748b;
+      --shadow:0 4px 20px rgba(0,0,0,0.08);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(135deg,#e0f2fe,#f0f9ff,#dbeafe);
+      color:var(--text);
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+      padding:30px;
+    }
+    .resume{
+      background:rgba(255,255,255,0.85);
+      backdrop-filter:blur(12px);
+      border-radius:16px;
+      box-shadow:var(--shadow);
+      width:100%;
+      max-width:1000px;
+      overflow:hidden;
+      animation:fadeIn 1.2s ease-in-out;
+    }
+    @keyframes fadeIn{
+      from{opacity:0;transform:translateY(20px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+    header{
+      background:linear-gradient(90deg,#2563eb,#60a5fa);
+      color:white;
+      padding:30px 40px;
+      text-align:center;
+    }
+    header h1{font-size:2rem;margin-bottom:6px;}
+    header h3{font-weight:400;font-size:1rem;opacity:0.9;}
+    .contact{
+      margin-top:10px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:15px;
+    }
+    .contact a{
+      color:white;
+      text-decoration:none;
+      border:1px solid rgba(255,255,255,0.5);
+      padding:6px 14px;
+      border-radius:8px;
+      transition:all 0.3s;
+      font-size:0.9rem;
+    }
+    .contact a:hover{background:white;color:#2563eb;}
+    section{
+      padding:30px 40px;
+      border-bottom:1px solid #e2e8f0;
+    }
+    section h2{
+      color:#2563eb;
+      font-size:1.3rem;
+      margin-bottom:12px;
+      border-left:4px solid #2563eb;
+      padding-left:10px;
+    }
+    p{margin-bottom:8px;line-height:1.6}
+    ul{margin-left:18px;margin-bottom:8px}
+    li{margin-bottom:5px;}
+    .skills{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:12px;
+    }
+    .skill{
+      background:#f1f5f9;
+      border-radius:10px;
+      padding:10px 14px;
+      box-shadow:inset 0 0 3px rgba(0,0,0,0.05);
+      transition:transform 0.3s;
+    }
+    .skill:hover{transform:scale(1.03);}
+    .bar{
+      height:8px;
+      background:#e2e8f0;
+      border-radius:6px;
+      overflow:hidden;
+      margin-top:5px;
+    }
+    .bar span{
+      display:block;
+      height:100%;
+      background:#2563eb;
+      width:0;
+      border-radius:6px;
+      animation:loadSkill 1.5s forwards;
+    }
+    @keyframes loadSkill{
+      from{width:0}
+      to{width:var(--level)}
+    }
+    .project{
+      background:#f8fafc;
+      padding:14px 16px;
+      border-radius:10px;
+      margin-bottom:12px;
+      box-shadow:var(--shadow);
+      transition:transform 0.3s;
+    }
+    .project:hover{transform:translateY(-4px);}
+    .sidebar{
+      background:#f9fafb;
+      padding:30px 40px;
+    }
+    footer{
+      text-align:center;
+      padding:15px;
+      font-size:0.85rem;
+      color:var(--muted);
+      background:#f1f5f9;
+    }
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <header>
+      <h1>Lokeshwaran C</h1>
+      <h3>Electronics & Communication Engineer</h3>
+      <div class="contact">
+        <a href="mailto:lokeshwaranchandrasekern@gmail.com">📧 Email</a>
+        <a href="tel:+919626564724">📞 Call</a>
+        <a href="https://www.linkedin.com/in/lokesh-waran-0622a32a3?fromQR=1" target="_blank">🔗 LinkedIn</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>🎯 Objective</h2>
+      <p>Motivated and visionary Electronics & Communication Engineer with strong skills in C, Python, and leadership. Seeking opportunities to apply technical and innovative thinking to improve operational efficiency and deliver impactful engineering solutions.</p>
+    </section>
+
+    <section>
+      <h2>📁 Projects</h2>
+      <div class="project">
+        <b>Pharmacy Management System</b> — Python (June 2025)<br>
+        <p>Developed a module for managing pharmacy inventory and data using database integration.</p>
+      </div>
+      <div class="project">
+        <b>Vehicle Management System</b> — Java (Dec 2024)<br>
+        <p>Created a visitor log management system using Java for improved vehicle tracking.</p>
+      </div>
+      <div class="project">
+        <b>Movie Metadata Extraction Tool</b> — Python (May 2024)<br>
+        <p>Built a metadata extraction system for organizing and analyzing movie information.</p>
+      </div>
+      <div class="project">
+        <b>Crossword Puzzle (C Module)</b> — C (Dec 2023)<br>
+        <p>Developed a C-based interactive crossword puzzle storing event data in structures.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>💡 Skills</h2>
+      <div class="skills">
+        <div class="skill"><b>C Programming</b><div class="bar"><span style="--level:90%"></span></div></div>
+        <div class="skill"><b>Python Programming</b><div class="bar"><span style="--level:85%"></span></div></div>
+        <div class="skill"><b>Java (Basic)</b><div class="bar"><span style="--level:70%"></span></div></div>
+        <div class="skill"><b>Communication & Teamwork</b><div class="bar"><span style="--level:80%"></span></div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>🏅 Certifications</h2>
+      <ul>
+        <li><b>Programming in Advanced C</b> — LIVEWARE, Karur (2023–2024)</li>
+        <li><b>Python Quick Start</b> — LinkedIn Learning (2023)</li>
+        <li><b>Programming in Python</b> — LIVEWARE, Karur (2024)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🎓 Education</h2>
+      <ul>
+        <li><b>B.E. Electronics and Communication Engineering</b> — K. Ramakrishnan College of Engineering (2023–2027)<br><span class="muted">CGPA: 6.89</span></li>
+        <li><b>Higher Secondary (XII)</b> — Karur Saraswathi Vidyalaya Hr. Sec. School (2023)<br><span class="muted">68%</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🔍 Areas of Interest</h2>
+      <ul>
+        <li>Business Management</li>
+        <li>Electrical Services Engineering</li>
+      </ul>
+    </section>
+
+    <footer>© 2025 Lokeshwaran C — Interactive Resume</footer>
+  </div>
+</body>
+</html>
